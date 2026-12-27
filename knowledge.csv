@@ -1,0 +1,1501 @@
+task,rows,cols,shape,noise,outliers,useless,best
+category,154,14,straight,low,no,no,Logistic Regression
+number,1681,11,straight,low,yes,yes,SVM
+category,170,6,curved,high,no,no,Random Forest
+category,137,3,straight,high,yes,yes,SVM
+category,360,19,rules,high,yes,no,Logistic Regression
+category,1019,17,curved,medium,yes,no,Gradient Boosting
+number,199,12,rules,medium,yes,no,Gradient Boosting
+category,1394,13,curved,high,yes,no,Random Forest
+category,1912,8,straight,low,yes,yes,Logistic Regression
+number,164,18,straight,medium,yes,yes,SVM
+category,124,20,rules,high,yes,no,Gradient Boosting
+number,345,4,curved,medium,yes,no,Gradient Boosting
+category,1659,6,straight,low,no,no,Logistic Regression
+category,1204,18,straight,high,yes,no,Logistic Regression
+number,212,17,straight,high,no,yes,Linear Regression
+category,1048,15,straight,medium,no,no,Logistic Regression
+category,271,12,rules,low,yes,no,Random Forest
+category,105,18,curved,medium,yes,no,Random Forest
+category,742,9,rules,low,no,no,Gradient Boosting
+category,1542,9,curved,low,yes,no,Gradient Boosting
+category,302,7,rules,low,no,yes,Gradient Boosting
+number,502,16,curved,high,no,no,Gradient Boosting
+category,120,8,rules,low,no,yes,Gradient Boosting
+number,568,15,straight,low,yes,no,SVM
+number,248,8,rules,medium,no,yes,Gradient Boosting
+category,60,5,straight,low,yes,no,Random Forest
+category,136,11,curved,low,no,yes,Gradient Boosting
+number,180,15,rules,low,yes,no,Random Forest
+category,1335,18,rules,high,yes,no,Logistic Regression
+category,354,2,straight,medium,yes,no,Logistic Regression
+number,270,6,curved,low,yes,yes,Random Forest
+category,76,19,curved,high,no,no,Logistic Regression
+category,446,5,curved,medium,no,no,Random Forest
+category,440,10,rules,high,no,no,Random Forest
+number,1277,2,straight,low,no,yes,Linear Regression
+number,299,8,rules,high,no,yes,Random Forest
+number,242,5,curved,high,yes,no,SVM
+number,610,15,straight,low,yes,yes,Linear Regression
+number,144,11,curved,high,no,yes,Gradient Boosting
+category,397,11,rules,low,no,no,Gradient Boosting
+category,682,15,curved,high,no,no,Random Forest
+category,886,20,rules,low,no,yes,Gradient Boosting
+number,279,16,curved,high,no,yes,Gradient Boosting
+category,69,14,curved,low,no,yes,Gradient Boosting
+category,148,4,curved,medium,no,yes,Gradient Boosting
+category,382,12,curved,high,yes,yes,Gradient Boosting
+category,78,19,curved,low,no,yes,Random Forest
+number,843,16,curved,medium,no,no,Gradient Boosting
+number,484,9,rules,medium,no,yes,Gradient Boosting
+number,480,8,straight,medium,yes,yes,SVM
+category,1116,16,rules,medium,no,yes,Gradient Boosting
+number,176,19,curved,low,no,no,Gradient Boosting
+category,449,13,curved,medium,yes,no,Random Forest
+category,746,2,rules,low,yes,yes,Logistic Regression
+number,369,6,curved,low,yes,yes,Random Forest
+category,1270,17,straight,low,yes,no,Logistic Regression
+number,63,15,rules,high,yes,yes,Gradient Boosting
+number,309,14,rules,high,yes,no,Random Forest
+category,1312,7,rules,low,yes,no,Random Forest
+category,1086,13,curved,low,yes,no,Gradient Boosting
+number,65,8,rules,low,yes,yes,Gradient Boosting
+number,898,9,curved,high,yes,yes,Random Forest
+number,825,13,rules,high,no,no,Gradient Boosting
+number,1946,12,rules,low,yes,yes,Random Forest
+category,375,19,straight,low,no,no,Logistic Regression
+number,369,2,straight,medium,yes,no,Random Forest
+category,681,19,curved,low,yes,yes,Gradient Boosting
+category,93,9,curved,medium,yes,no,Random Forest
+number,1175,11,straight,high,yes,yes,Linear Regression
+number,380,13,rules,high,no,yes,Random Forest
+category,759,9,curved,low,no,yes,Gradient Boosting
+category,381,6,curved,high,no,yes,SVM
+category,61,17,curved,low,no,no,Gradient Boosting
+category,173,11,straight,low,yes,yes,Logistic Regression
+number,372,18,rules,high,yes,yes,Random Forest
+category,102,6,rules,medium,no,yes,Random Forest
+category,1901,17,curved,high,yes,yes,Gradient Boosting
+number,414,16,rules,low,yes,no,Gradient Boosting
+category,1485,9,straight,medium,no,yes,Logistic Regression
+number,77,19,rules,high,no,no,Random Forest
+category,64,15,rules,low,no,yes,Gradient Boosting
+number,126,10,curved,high,no,yes,Random Forest
+category,1201,20,rules,low,yes,yes,Gradient Boosting
+category,70,8,straight,medium,no,no,Logistic Regression
+category,1409,15,curved,high,yes,yes,Gradient Boosting
+category,313,2,curved,medium,yes,no,KNN
+category,110,13,straight,medium,no,no,Logistic Regression
+category,936,12,curved,low,yes,no,Gradient Boosting
+category,706,5,rules,high,yes,yes,Logistic Regression
+category,892,12,straight,high,no,no,Logistic Regression
+category,655,9,straight,medium,no,no,Logistic Regression
+category,1460,7,straight,high,yes,no,Logistic Regression
+number,78,13,curved,medium,no,no,Gradient Boosting
+category,403,20,straight,medium,no,no,Logistic Regression
+number,953,6,straight,high,no,no,Linear Regression
+number,1475,12,curved,low,no,no,SVM
+category,786,15,straight,medium,yes,no,SVM
+number,273,14,curved,medium,yes,yes,Random Forest
+number,1187,19,curved,low,no,no,Gradient Boosting
+category,435,11,straight,medium,yes,yes,Gradient Boosting
+category,485,17,straight,low,no,no,Logistic Regression
+number,211,19,straight,high,no,yes,Linear Regression
+number,468,5,straight,high,no,no,Linear Regression
+category,131,7,rules,low,yes,yes,Random Forest
+category,679,17,straight,low,no,no,Logistic Regression
+number,1940,14,rules,low,yes,yes,Random Forest
+category,69,20,straight,low,yes,no,Logistic Regression
+number,320,14,rules,medium,no,yes,Gradient Boosting
+number,550,18,straight,low,no,no,Linear Regression
+category,1146,12,curved,high,no,no,Gradient Boosting
+category,361,19,straight,high,yes,yes,Logistic Regression
+number,108,4,rules,medium,no,yes,Random Forest
+number,1157,4,curved,high,yes,no,SVM
+number,101,3,rules,low,no,yes,Random Forest
+number,98,15,straight,medium,no,yes,Linear Regression
+category,498,15,straight,medium,no,yes,Logistic Regression
+number,1298,5,straight,high,yes,yes,Gradient Boosting
+number,104,18,straight,medium,yes,no,SVM
+number,1606,19,curved,low,yes,no,SVM
+number,781,20,curved,high,yes,no,Gradient Boosting
+number,73,18,curved,low,no,yes,Random Forest
+number,170,14,straight,high,yes,yes,Random Forest
+category,111,17,curved,medium,no,no,Random Forest
+number,72,14,rules,low,no,no,Gradient Boosting
+category,943,16,curved,high,no,yes,Gradient Boosting
+number,338,18,straight,medium,yes,no,Linear Regression
+number,1630,2,rules,low,yes,yes,Random Forest
+category,125,3,curved,low,yes,yes,Gradient Boosting
+category,314,14,rules,medium,no,no,Gradient Boosting
+category,136,9,rules,high,yes,yes,Gradient Boosting
+category,78,10,rules,low,yes,no,SVM
+number,493,14,curved,medium,yes,no,Gradient Boosting
+category,1008,4,straight,high,yes,yes,Logistic Regression
+category,361,20,straight,medium,yes,yes,SVM
+category,351,20,curved,medium,no,yes,Gradient Boosting
+number,160,12,straight,high,no,yes,Linear Regression
+category,76,4,straight,low,no,no,Logistic Regression
+number,157,18,rules,medium,no,yes,Random Forest
+category,942,12,curved,medium,yes,yes,Gradient Boosting
+number,455,9,curved,low,no,no,Gradient Boosting
+category,530,14,rules,high,no,no,Gradient Boosting
+number,1981,15,rules,low,yes,no,Gradient Boosting
+number,87,2,curved,medium,yes,yes,SVM
+category,1843,9,straight,medium,yes,yes,Logistic Regression
+number,73,17,rules,low,no,no,Gradient Boosting
+category,153,13,straight,high,yes,no,Logistic Regression
+category,226,17,rules,medium,no,no,Gradient Boosting
+number,931,20,curved,medium,yes,yes,Gradient Boosting
+number,412,14,rules,high,no,yes,Random Forest
+number,149,3,curved,low,yes,yes,Random Forest
+category,1569,2,straight,high,no,no,Logistic Regression
+category,212,11,rules,high,no,yes,Logistic Regression
+category,149,6,rules,low,no,yes,Random Forest
+category,404,19,rules,low,no,yes,Gradient Boosting
+number,605,13,rules,low,yes,no,Random Forest
+number,1104,7,curved,medium,no,yes,Gradient Boosting
+category,60,4,rules,low,no,no,SVM
+number,1232,6,curved,medium,no,no,SVM
+number,920,20,curved,medium,no,yes,Gradient Boosting
+category,452,17,straight,medium,yes,no,SVM
+number,474,12,straight,medium,no,yes,Linear Regression
+category,757,10,curved,low,no,no,Gradient Boosting
+category,135,3,straight,medium,yes,yes,Logistic Regression
+number,66,17,straight,medium,no,yes,Linear Regression
+category,208,3,straight,medium,yes,no,Logistic Regression
+category,454,10,curved,high,no,yes,Gradient Boosting
+category,108,15,straight,high,no,no,Logistic Regression
+category,585,4,rules,medium,yes,no,Gradient Boosting
+number,68,7,curved,high,no,yes,Random Forest
+category,869,11,straight,medium,no,yes,Logistic Regression
+category,1728,16,straight,high,no,yes,Logistic Regression
+category,859,3,curved,medium,no,no,SVM
+number,1527,5,straight,medium,no,no,Linear Regression
+category,354,3,curved,low,yes,no,Gradient Boosting
+number,1111,19,straight,high,yes,no,SVM
+category,379,12,rules,low,no,no,Gradient Boosting
+number,100,19,rules,high,yes,yes,Linear Regression
+category,180,11,straight,medium,no,yes,Logistic Regression
+category,70,16,straight,low,no,yes,Logistic Regression
+category,1622,19,rules,high,no,no,Gradient Boosting
+number,624,12,curved,medium,yes,no,Gradient Boosting
+category,473,16,rules,medium,yes,yes,Random Forest
+category,183,5,straight,medium,yes,no,Logistic Regression
+category,1421,20,straight,high,yes,no,Logistic Regression
+number,464,2,straight,high,no,yes,Linear Regression
+number,393,6,rules,medium,no,no,Random Forest
+number,555,12,curved,high,yes,yes,Gradient Boosting
+category,204,6,straight,medium,no,no,Logistic Regression
+number,748,3,rules,high,yes,yes,Gradient Boosting
+number,98,11,curved,medium,yes,yes,Random Forest
+number,80,12,straight,high,no,yes,Random Forest
+number,968,20,straight,low,no,no,Linear Regression
+category,501,14,curved,low,yes,no,Random Forest
+category,145,11,curved,high,no,no,Gradient Boosting
+category,1249,18,rules,low,no,no,Gradient Boosting
+number,80,2,curved,high,no,no,SVM
+number,258,18,straight,high,no,yes,Linear Regression
+category,942,19,rules,high,no,yes,Random Forest
+number,1069,17,rules,low,no,yes,Gradient Boosting
+number,504,14,straight,low,no,no,Linear Regression
+number,615,14,curved,low,yes,no,SVM
+number,393,20,rules,medium,yes,yes,Random Forest
+number,284,8,straight,high,no,yes,Linear Regression
+number,200,16,rules,low,no,no,Gradient Boosting
+category,1034,12,straight,medium,yes,no,Logistic Regression
+category,133,19,curved,high,yes,no,Random Forest
+category,234,18,straight,high,no,no,Logistic Regression
+number,340,7,rules,high,yes,yes,Gradient Boosting
+category,655,20,rules,low,no,yes,Gradient Boosting
+category,464,7,curved,high,yes,no,Gradient Boosting
+number,659,15,curved,medium,yes,yes,Gradient Boosting
+number,225,10,rules,low,yes,yes,Gradient Boosting
+number,168,12,straight,medium,no,yes,Linear Regression
+number,712,14,straight,medium,no,no,Linear Regression
+number,262,3,straight,low,no,yes,Linear Regression
+category,70,19,curved,high,yes,yes,Gradient Boosting
+category,776,19,curved,medium,no,yes,Gradient Boosting
+category,762,18,rules,high,yes,yes,Gradient Boosting
+category,488,20,curved,high,yes,yes,Random Forest
+number,167,15,straight,high,no,yes,SVM
+category,112,18,straight,high,yes,yes,Gradient Boosting
+number,150,10,straight,high,no,yes,Linear Regression
+number,707,9,straight,high,yes,yes,SVM
+number,252,18,rules,high,yes,no,SVM
+category,145,12,curved,medium,no,no,Random Forest
+category,273,13,straight,high,no,no,Logistic Regression
+category,702,14,straight,high,yes,yes,Logistic Regression
+number,334,11,rules,low,yes,no,Gradient Boosting
+category,291,14,straight,medium,no,no,Logistic Regression
+category,1492,18,straight,low,no,no,Logistic Regression
+category,366,2,straight,high,no,yes,Logistic Regression
+number,1270,12,curved,low,no,no,Gradient Boosting
+category,624,13,curved,medium,yes,no,Gradient Boosting
+number,456,3,rules,low,yes,no,Random Forest
+number,291,17,straight,low,yes,no,SVM
+category,76,11,straight,low,yes,no,Logistic Regression
+category,180,17,curved,high,yes,yes,Gradient Boosting
+category,80,11,rules,low,no,yes,Logistic Regression
+category,1197,9,straight,high,yes,yes,Logistic Regression
+category,140,2,straight,high,yes,no,KNN
+category,63,14,curved,low,no,no,Gradient Boosting
+number,208,6,straight,high,no,no,Linear Regression
+category,1275,3,curved,medium,yes,no,Gradient Boosting
+category,1305,10,rules,high,yes,yes,Gradient Boosting
+category,286,3,rules,medium,no,yes,Logistic Regression
+category,310,9,straight,low,yes,no,Logistic Regression
+category,183,6,rules,high,no,yes,Logistic Regression
+number,807,16,straight,medium,no,yes,Linear Regression
+category,775,14,straight,low,yes,yes,Logistic Regression
+category,1885,20,rules,high,yes,no,Gradient Boosting
+number,597,5,straight,low,yes,no,SVM
+number,1348,12,curved,low,no,no,Gradient Boosting
+category,375,12,straight,high,no,yes,Logistic Regression
+category,558,6,rules,low,yes,yes,Gradient Boosting
+number,375,10,rules,high,no,no,Gradient Boosting
+number,320,17,curved,high,yes,yes,Gradient Boosting
+number,1925,15,straight,high,no,no,Linear Regression
+category,1160,16,curved,medium,no,yes,Gradient Boosting
+category,1302,8,rules,high,no,no,Gradient Boosting
+number,393,13,rules,medium,no,yes,Gradient Boosting
+category,679,19,straight,high,no,no,Logistic Regression
+number,440,8,curved,high,no,no,Random Forest
+category,475,17,curved,high,yes,yes,Gradient Boosting
+category,90,8,straight,low,yes,yes,SVM
+number,319,9,rules,medium,yes,no,Random Forest
+category,82,7,rules,high,no,yes,Logistic Regression
+number,301,5,rules,high,no,no,Random Forest
+category,232,12,straight,high,no,no,Logistic Regression
+category,376,20,curved,high,no,yes,Gradient Boosting
+category,287,7,straight,low,no,yes,Logistic Regression
+category,1136,9,rules,medium,yes,no,Gradient Boosting
+category,1166,16,curved,medium,yes,no,Gradient Boosting
+number,208,10,straight,medium,yes,yes,SVM
+number,1029,5,straight,medium,no,yes,Linear Regression
+category,133,20,straight,medium,no,yes,Logistic Regression
+number,986,19,rules,low,yes,no,Gradient Boosting
+category,74,17,rules,low,yes,yes,Gradient Boosting
+number,140,11,straight,medium,no,no,Linear Regression
+category,94,15,rules,low,yes,yes,Random Forest
+category,1198,2,rules,low,no,no,Gradient Boosting
+number,770,20,straight,high,yes,yes,Gradient Boosting
+category,1441,10,rules,low,yes,no,Gradient Boosting
+category,111,13,rules,high,no,yes,Logistic Regression
+number,184,16,curved,medium,no,no,Gradient Boosting
+number,63,13,rules,medium,no,yes,Gradient Boosting
+category,139,2,straight,high,no,no,Logistic Regression
+number,900,10,rules,low,yes,no,Random Forest
+category,733,18,curved,low,no,yes,Gradient Boosting
+number,215,15,straight,high,yes,yes,Linear Regression
+category,84,18,rules,low,no,no,KNN
+number,120,9,curved,medium,no,no,Gradient Boosting
+number,325,5,rules,high,no,no,Linear Regression
+category,723,15,rules,high,no,yes,Gradient Boosting
+number,1153,15,rules,low,no,no,Gradient Boosting
+number,393,14,curved,medium,yes,no,Gradient Boosting
+number,75,4,rules,high,yes,yes,Random Forest
+number,342,14,straight,low,no,no,Linear Regression
+number,157,3,rules,low,yes,no,Gradient Boosting
+number,535,11,rules,medium,no,yes,Gradient Boosting
+category,229,15,straight,low,no,yes,Logistic Regression
+number,427,14,rules,medium,yes,no,Gradient Boosting
+number,121,9,curved,medium,no,yes,Gradient Boosting
+category,713,16,straight,high,yes,yes,Logistic Regression
+number,258,6,curved,high,no,no,Random Forest
+category,1402,12,curved,medium,no,yes,Gradient Boosting
+number,678,15,straight,medium,yes,yes,SVM
+category,172,3,curved,low,yes,yes,Gradient Boosting
+category,636,14,straight,medium,yes,yes,Logistic Regression
+category,410,15,straight,high,no,yes,Logistic Regression
+category,74,6,rules,high,yes,yes,Gradient Boosting
+number,1720,11,rules,high,no,yes,Gradient Boosting
+number,432,4,straight,medium,no,yes,Linear Regression
+number,213,12,rules,medium,no,no,Gradient Boosting
+number,305,14,straight,high,yes,no,SVM
+number,730,19,curved,high,yes,yes,Gradient Boosting
+category,1319,16,curved,low,no,yes,Gradient Boosting
+number,72,20,straight,high,yes,yes,Random Forest
+number,124,19,straight,high,yes,yes,SVM
+number,873,20,straight,high,no,no,Linear Regression
+category,1240,6,straight,low,no,no,Logistic Regression
+number,697,17,straight,low,yes,yes,SVM
+number,1450,14,curved,medium,no,yes,Gradient Boosting
+number,318,7,straight,low,no,no,Linear Regression
+category,1122,7,straight,high,yes,yes,Logistic Regression
+number,496,6,rules,medium,yes,no,Random Forest
+number,227,10,rules,medium,yes,yes,Random Forest
+number,381,2,curved,high,no,yes,SVM
+number,131,14,straight,medium,yes,no,SVM
+number,231,19,curved,high,yes,yes,Gradient Boosting
+category,153,6,curved,low,no,yes,Gradient Boosting
+category,1527,20,curved,high,yes,no,Gradient Boosting
+number,200,8,rules,low,no,no,Gradient Boosting
+number,873,4,straight,low,yes,yes,Random Forest
+number,1107,19,curved,medium,yes,yes,Gradient Boosting
+category,246,10,curved,low,no,no,Gradient Boosting
+number,306,8,rules,low,yes,no,Gradient Boosting
+number,190,19,straight,high,no,no,Linear Regression
+number,166,2,curved,high,no,yes,SVM
+category,1696,16,rules,medium,no,yes,Random Forest
+number,1423,7,straight,high,yes,yes,Linear Regression
+number,431,17,straight,high,yes,yes,SVM
+category,340,13,straight,medium,no,yes,Logistic Regression
+category,314,13,straight,low,no,no,Logistic Regression
+number,79,16,rules,low,no,no,Gradient Boosting
+number,252,15,rules,high,no,no,Random Forest
+number,240,14,rules,high,no,no,Random Forest
+category,522,6,rules,low,yes,no,Gradient Boosting
+category,502,7,rules,high,yes,no,Gradient Boosting
+number,556,6,rules,medium,no,yes,Random Forest
+category,447,8,curved,high,yes,no,Gradient Boosting
+number,285,19,rules,medium,no,yes,Gradient Boosting
+category,351,14,rules,low,yes,yes,Gradient Boosting
+number,442,7,curved,high,yes,yes,Random Forest
+number,72,16,straight,high,no,yes,SVM
+category,109,13,curved,low,yes,yes,Gradient Boosting
+number,667,5,rules,high,no,no,Gradient Boosting
+number,242,7,curved,medium,no,no,SVM
+category,157,7,rules,low,yes,yes,Random Forest
+category,404,13,curved,medium,no,yes,Gradient Boosting
+number,536,10,rules,medium,yes,yes,Random Forest
+category,1332,19,curved,high,no,yes,Gradient Boosting
+category,328,9,straight,low,yes,no,SVM
+category,481,4,straight,low,yes,no,Logistic Regression
+number,1444,20,curved,medium,yes,no,Gradient Boosting
+category,671,3,rules,low,yes,no,Gradient Boosting
+number,881,16,rules,medium,yes,no,Gradient Boosting
+number,522,4,curved,low,yes,yes,SVM
+category,1548,9,curved,high,yes,yes,Gradient Boosting
+category,483,8,curved,medium,yes,yes,Gradient Boosting
+category,226,17,straight,low,yes,no,Logistic Regression
+number,1064,17,curved,low,yes,yes,Gradient Boosting
+category,1318,8,curved,medium,yes,no,Gradient Boosting
+category,577,15,rules,low,yes,no,Gradient Boosting
+category,390,19,rules,high,yes,no,Logistic Regression
+category,429,4,curved,low,no,yes,Random Forest
+number,1484,19,rules,medium,yes,no,Random Forest
+number,643,10,rules,low,yes,no,Gradient Boosting
+category,214,7,straight,low,yes,no,SVM
+category,95,12,curved,low,yes,no,Random Forest
+category,449,13,straight,low,no,no,Logistic Regression
+category,65,6,rules,medium,yes,yes,Logistic Regression
+category,1646,17,curved,high,no,yes,Gradient Boosting
+number,378,7,curved,high,no,yes,Gradient Boosting
+number,1017,2,straight,high,no,yes,Linear Regression
+number,1754,10,straight,medium,no,yes,Linear Regression
+category,464,8,curved,low,yes,yes,Gradient Boosting
+number,219,6,straight,high,no,yes,Linear Regression
+number,220,8,straight,medium,no,yes,Linear Regression
+number,1211,5,rules,high,no,no,Gradient Boosting
+number,386,2,rules,medium,no,yes,Gradient Boosting
+category,1539,14,rules,high,no,no,Gradient Boosting
+number,1601,2,curved,medium,no,yes,SVM
+category,262,6,straight,high,yes,no,Logistic Regression
+category,161,9,rules,high,yes,no,Random Forest
+number,76,17,curved,medium,no,yes,Gradient Boosting
+number,577,3,curved,high,no,no,SVM
+category,125,9,rules,high,no,no,Random Forest
+category,969,10,curved,medium,yes,no,Gradient Boosting
+category,305,17,rules,medium,yes,yes,Gradient Boosting
+category,725,14,curved,medium,no,no,Gradient Boosting
+category,512,5,straight,high,no,no,Logistic Regression
+number,231,15,rules,low,yes,yes,Gradient Boosting
+category,1262,7,rules,low,yes,no,Gradient Boosting
+category,1606,5,rules,low,yes,yes,Gradient Boosting
+category,293,7,rules,low,yes,yes,Random Forest
+number,122,18,straight,high,yes,yes,Linear Regression
+category,78,3,curved,high,no,no,KNN
+number,147,5,rules,high,no,no,Random Forest
+number,127,13,rules,low,yes,no,Gradient Boosting
+number,208,7,rules,low,yes,yes,Gradient Boosting
+number,1308,10,rules,high,yes,no,Random Forest
+number,1410,4,rules,high,no,yes,Gradient Boosting
+category,346,15,rules,low,no,no,Gradient Boosting
+number,330,2,rules,low,no,no,Gradient Boosting
+category,409,10,straight,medium,no,yes,Logistic Regression
+number,779,16,curved,high,no,yes,Gradient Boosting
+category,332,2,curved,low,no,yes,Random Forest
+number,271,20,curved,high,no,no,Random Forest
+category,1928,8,curved,low,no,no,Gradient Boosting
+category,928,20,rules,medium,no,no,Gradient Boosting
+category,1647,16,rules,high,no,no,SVM
+number,122,5,rules,low,no,yes,Random Forest
+number,668,13,curved,medium,yes,no,Gradient Boosting
+category,408,13,rules,high,no,yes,Random Forest
+number,146,16,rules,low,yes,yes,Random Forest
+number,111,3,rules,low,yes,yes,Random Forest
+number,105,12,straight,low,yes,no,SVM
+category,1761,12,straight,high,no,yes,Logistic Regression
+number,490,14,rules,medium,no,no,Gradient Boosting
+number,69,12,rules,high,no,yes,Random Forest
+number,733,16,rules,high,no,yes,Random Forest
+category,1135,3,curved,medium,yes,yes,Random Forest
+category,473,14,rules,low,yes,yes,Gradient Boosting
+number,491,9,rules,low,yes,yes,Random Forest
+category,628,6,straight,low,yes,no,Logistic Regression
+category,248,16,rules,low,no,no,Gradient Boosting
+category,268,6,curved,low,yes,yes,Gradient Boosting
+category,951,6,straight,medium,yes,yes,Logistic Regression
+category,662,18,curved,high,no,yes,Gradient Boosting
+number,420,20,rules,high,yes,yes,Random Forest
+number,75,20,rules,medium,no,yes,Gradient Boosting
+category,410,5,rules,medium,no,yes,Gradient Boosting
+category,967,10,rules,low,no,no,Gradient Boosting
+number,282,3,curved,high,no,yes,Random Forest
+category,89,17,straight,high,no,yes,Logistic Regression
+number,65,11,straight,high,yes,no,Linear Regression
+number,789,15,straight,medium,yes,no,SVM
+number,646,14,curved,medium,yes,yes,Gradient Boosting
+category,88,2,rules,medium,no,no,SVM
+category,108,18,straight,high,yes,no,SVM
+number,70,11,curved,high,no,no,Random Forest
+category,117,9,straight,high,yes,yes,Random Forest
+category,67,20,straight,high,no,yes,Logistic Regression
+category,287,5,straight,medium,yes,yes,Logistic Regression
+number,338,4,curved,low,no,no,SVM
+category,1981,9,rules,low,yes,yes,Gradient Boosting
+number,288,10,straight,low,yes,yes,Random Forest
+number,1142,9,rules,low,no,yes,Gradient Boosting
+number,179,13,rules,low,yes,no,Gradient Boosting
+number,234,18,curved,low,yes,no,Random Forest
+number,1100,2,rules,medium,yes,yes,KNN
+category,301,18,curved,low,no,no,Random Forest
+category,281,18,straight,medium,yes,yes,Logistic Regression
+category,166,19,curved,low,yes,yes,Gradient Boosting
+number,312,12,curved,high,yes,no,Random Forest
+number,107,18,straight,high,no,no,Linear Regression
+category,178,5,rules,medium,no,yes,Gradient Boosting
+number,525,12,straight,high,yes,no,Gradient Boosting
+number,1449,17,straight,medium,yes,no,SVM
+number,1819,11,straight,low,no,no,Linear Regression
+category,89,10,curved,low,yes,no,Gradient Boosting
+number,62,9,rules,low,no,yes,Random Forest
+number,328,12,curved,high,no,no,Gradient Boosting
+number,258,16,curved,medium,no,no,Gradient Boosting
+number,230,17,rules,high,no,no,Random Forest
+number,630,3,straight,low,no,yes,Linear Regression
+category,277,2,curved,high,no,no,SVM
+category,624,17,rules,medium,no,yes,Gradient Boosting
+number,200,10,rules,low,yes,no,Random Forest
+category,451,6,rules,low,no,yes,Random Forest
+category,527,16,curved,medium,yes,yes,Gradient Boosting
+category,634,18,rules,low,no,yes,Random Forest
+number,127,15,rules,high,yes,yes,Random Forest
+number,182,4,rules,medium,yes,no,Gradient Boosting
+category,1489,3,rules,high,no,no,SVM
+category,231,12,curved,medium,yes,yes,Gradient Boosting
+number,1941,17,straight,low,no,yes,Linear Regression
+category,135,11,curved,high,yes,no,Gradient Boosting
+category,63,2,straight,high,yes,no,Logistic Regression
+category,1071,14,curved,medium,no,no,Gradient Boosting
+category,183,7,straight,high,yes,no,Logistic Regression
+number,1731,16,curved,low,yes,no,SVM
+category,858,13,curved,medium,yes,no,Gradient Boosting
+category,847,18,rules,high,no,yes,Gradient Boosting
+category,1007,19,straight,high,yes,yes,Logistic Regression
+number,1158,13,straight,medium,no,yes,Linear Regression
+number,186,19,curved,low,yes,yes,Gradient Boosting
+number,541,10,rules,high,yes,yes,Random Forest
+number,1525,16,rules,low,yes,yes,Random Forest
+category,343,19,straight,low,yes,no,SVM
+category,1198,12,curved,medium,no,no,Gradient Boosting
+category,565,20,curved,medium,no,yes,Gradient Boosting
+number,225,4,rules,high,yes,no,Random Forest
+number,142,9,straight,high,yes,yes,Linear Regression
+category,65,2,curved,medium,no,yes,Random Forest
+category,706,18,rules,low,no,yes,Gradient Boosting
+category,233,7,rules,medium,yes,no,Random Forest
+category,137,7,straight,medium,yes,no,Logistic Regression
+category,129,18,curved,high,yes,no,Random Forest
+category,1652,9,rules,medium,yes,yes,Gradient Boosting
+number,289,12,rules,low,no,no,Gradient Boosting
+category,288,19,straight,low,yes,yes,Logistic Regression
+number,1692,5,rules,low,yes,no,Random Forest
+category,152,9,curved,medium,no,no,Random Forest
+category,1009,14,curved,low,yes,no,Gradient Boosting
+number,83,14,rules,high,yes,yes,Random Forest
+number,594,3,straight,low,yes,no,SVM
+category,234,16,curved,low,yes,no,Gradient Boosting
+number,1534,6,straight,medium,no,yes,Linear Regression
+category,63,5,curved,medium,yes,no,Random Forest
+number,240,7,rules,low,no,no,Gradient Boosting
+number,150,17,curved,medium,yes,no,SVM
+number,597,2,straight,high,no,no,Linear Regression
+number,1931,2,straight,medium,no,yes,Linear Regression
+number,354,3,rules,medium,no,no,Gradient Boosting
+category,67,16,curved,low,no,no,Random Forest
+category,70,8,straight,low,no,yes,Logistic Regression
+category,315,11,rules,low,yes,yes,Gradient Boosting
+number,151,18,straight,medium,yes,no,SVM
+number,221,4,straight,high,no,no,Linear Regression
+number,97,13,rules,high,no,yes,Random Forest
+category,1579,17,straight,medium,no,yes,Logistic Regression
+category,81,5,curved,low,yes,yes,Gradient Boosting
+category,556,12,straight,high,no,no,Logistic Regression
+category,1439,11,rules,low,no,yes,Gradient Boosting
+number,139,20,straight,low,yes,yes,Gradient Boosting
+category,84,5,curved,low,no,yes,Gradient Boosting
+number,1233,8,straight,low,yes,yes,Random Forest
+number,1726,11,curved,high,no,no,Gradient Boosting
+number,276,2,rules,high,no,no,SVM
+number,179,6,straight,low,no,yes,Linear Regression
+number,231,15,straight,low,yes,yes,Random Forest
+category,1387,20,curved,low,no,no,Gradient Boosting
+category,609,10,rules,medium,yes,no,Gradient Boosting
+number,1317,8,straight,medium,yes,no,SVM
+number,1051,5,curved,medium,yes,yes,SVM
+number,361,16,straight,medium,no,yes,Linear Regression
+number,512,2,rules,high,yes,no,KNN
+number,478,5,straight,high,no,yes,Linear Regression
+number,417,3,curved,low,no,no,SVM
+category,1449,8,curved,high,yes,yes,Gradient Boosting
+number,129,20,curved,high,yes,no,Random Forest
+number,144,4,straight,medium,no,yes,Linear Regression
+category,547,15,straight,low,yes,yes,Logistic Regression
+category,269,20,straight,low,yes,yes,SVM
+number,62,6,rules,low,no,yes,Gradient Boosting
+number,95,15,rules,low,yes,no,Gradient Boosting
+category,237,17,curved,low,no,yes,Random Forest
+number,106,14,straight,medium,no,no,Linear Regression
+number,845,17,rules,high,yes,yes,Random Forest
+category,62,11,curved,medium,no,no,Random Forest
+number,981,15,rules,low,yes,yes,Random Forest
+number,89,14,straight,high,no,no,Linear Regression
+number,1434,5,curved,high,yes,yes,SVM
+number,377,14,rules,medium,no,no,Gradient Boosting
+category,420,11,rules,high,no,yes,Logistic Regression
+category,1045,20,straight,low,no,no,Logistic Regression
+number,908,14,straight,low,yes,yes,SVM
+category,1642,16,rules,low,no,yes,Random Forest
+number,110,17,rules,high,yes,yes,Random Forest
+number,63,15,curved,medium,no,no,KNN
+category,327,15,rules,medium,no,no,Gradient Boosting
+category,137,13,curved,high,yes,yes,Random Forest
+category,1726,5,curved,high,no,no,Gradient Boosting
+number,1143,11,straight,low,no,no,Linear Regression
+category,254,3,curved,medium,yes,yes,Random Forest
+number,1224,17,rules,high,yes,no,Random Forest
+number,66,14,rules,medium,no,no,Gradient Boosting
+category,125,8,rules,low,no,yes,Gradient Boosting
+category,1633,6,straight,low,no,no,Logistic Regression
+number,85,2,rules,low,yes,yes,SVM
+number,67,12,rules,medium,no,yes,Random Forest
+category,105,6,rules,medium,no,no,SVM
+number,195,3,rules,low,yes,yes,Random Forest
+number,416,19,curved,high,yes,no,Random Forest
+number,1891,7,curved,medium,yes,yes,SVM
+category,390,6,straight,low,no,yes,Logistic Regression
+category,62,7,rules,high,no,no,Logistic Regression
+number,1958,20,curved,high,yes,no,Gradient Boosting
+number,152,14,curved,high,no,yes,Random Forest
+category,150,15,rules,high,yes,yes,Gradient Boosting
+number,203,7,curved,low,yes,yes,Random Forest
+number,74,3,curved,low,yes,yes,Random Forest
+category,1260,14,curved,high,no,no,Gradient Boosting
+category,291,7,rules,medium,yes,yes,Random Forest
+category,1764,13,straight,high,no,yes,Logistic Regression
+category,189,14,rules,high,no,no,Logistic Regression
+category,461,16,curved,medium,yes,yes,Gradient Boosting
+number,1839,20,curved,low,no,no,Gradient Boosting
+category,732,15,curved,high,no,yes,Random Forest
+number,61,6,rules,high,yes,yes,SVM
+number,60,17,rules,high,no,yes,Linear Regression
+number,1347,7,rules,high,yes,yes,Random Forest
+number,227,5,curved,low,yes,no,KNN
+number,61,6,rules,low,yes,no,SVM
+number,1090,4,rules,medium,yes,yes,Random Forest
+category,780,16,rules,low,no,no,Gradient Boosting
+category,567,14,curved,high,yes,no,Random Forest
+number,988,11,curved,low,yes,no,Gradient Boosting
+category,101,15,rules,medium,no,no,Random Forest
+number,266,8,curved,low,yes,no,Gradient Boosting
+category,1014,15,curved,low,yes,no,Gradient Boosting
+category,177,4,straight,medium,yes,no,Logistic Regression
+number,977,17,rules,high,yes,no,Random Forest
+category,85,3,rules,medium,no,yes,Gradient Boosting
+category,184,20,curved,medium,yes,no,Gradient Boosting
+number,1248,9,curved,medium,no,no,Gradient Boosting
+category,135,2,straight,medium,yes,yes,Logistic Regression
+number,527,12,straight,low,yes,yes,Random Forest
+number,337,4,rules,high,yes,no,SVM
+category,302,19,curved,medium,yes,no,Gradient Boosting
+number,345,11,rules,high,no,no,Gradient Boosting
+number,73,5,straight,low,yes,yes,Random Forest
+category,1302,2,rules,high,no,yes,SVM
+number,80,2,curved,low,no,yes,Random Forest
+number,429,9,rules,low,no,yes,Random Forest
+category,1292,10,curved,low,yes,yes,Gradient Boosting
+category,362,4,straight,medium,yes,yes,Logistic Regression
+number,433,20,rules,low,yes,no,Random Forest
+category,83,18,rules,medium,no,yes,Random Forest
+number,61,12,curved,low,no,yes,Gradient Boosting
+number,90,18,curved,medium,no,yes,Gradient Boosting
+number,418,3,curved,medium,no,no,SVM
+category,906,3,curved,low,yes,no,Gradient Boosting
+number,447,19,rules,low,yes,yes,Gradient Boosting
+category,245,18,rules,high,yes,yes,Logistic Regression
+number,84,9,straight,low,no,yes,Linear Regression
+number,114,9,curved,high,yes,no,Gradient Boosting
+category,633,7,rules,high,no,yes,Gradient Boosting
+category,1147,19,rules,low,yes,yes,Gradient Boosting
+category,417,12,rules,high,yes,no,Gradient Boosting
+category,1398,3,rules,high,yes,yes,SVM
+number,389,12,straight,low,no,no,Linear Regression
+category,78,2,rules,medium,no,yes,Gradient Boosting
+category,162,14,rules,high,no,no,Logistic Regression
+number,114,13,curved,medium,no,no,Gradient Boosting
+category,205,10,straight,low,yes,no,SVM
+number,71,12,straight,high,yes,no,SVM
+number,188,14,straight,high,yes,yes,SVM
+category,1035,15,rules,low,yes,yes,Random Forest
+category,470,11,straight,high,yes,yes,Logistic Regression
+category,1261,3,curved,medium,yes,yes,Random Forest
+category,71,15,curved,medium,no,no,Random Forest
+number,491,9,curved,low,no,no,Gradient Boosting
+number,1940,8,straight,high,no,yes,Linear Regression
+number,64,10,rules,medium,no,yes,Random Forest
+number,963,4,rules,medium,no,no,Gradient Boosting
+number,665,18,rules,high,no,yes,Random Forest
+number,64,4,straight,high,yes,yes,SVM
+category,63,2,rules,medium,yes,yes,Logistic Regression
+number,1289,9,rules,medium,no,yes,Random Forest
+number,409,6,curved,high,yes,yes,SVM
+number,81,2,curved,medium,yes,no,Gradient Boosting
+category,89,2,curved,high,no,no,Random Forest
+category,752,16,curved,low,yes,no,Gradient Boosting
+category,148,7,straight,medium,no,no,Logistic Regression
+category,413,16,straight,medium,no,yes,Logistic Regression
+category,1213,2,curved,medium,yes,yes,SVM
+category,569,10,rules,high,no,no,Random Forest
+category,85,3,straight,high,no,no,Logistic Regression
+number,279,6,rules,low,yes,yes,Random Forest
+number,1836,10,rules,high,yes,yes,Random Forest
+category,544,13,rules,low,yes,yes,Random Forest
+category,642,20,rules,high,no,no,Random Forest
+category,799,8,curved,medium,no,no,Gradient Boosting
+category,1803,5,curved,medium,no,no,Gradient Boosting
+number,339,7,curved,low,no,yes,Gradient Boosting
+number,651,2,curved,high,no,yes,SVM
+category,588,11,rules,low,yes,yes,Gradient Boosting
+category,98,8,straight,low,no,no,Logistic Regression
+category,93,2,curved,medium,yes,yes,Random Forest
+category,176,11,straight,high,yes,yes,Logistic Regression
+category,598,10,straight,low,no,yes,Logistic Regression
+category,1768,18,curved,high,yes,yes,Gradient Boosting
+number,419,13,straight,medium,no,yes,Linear Regression
+category,617,13,straight,high,no,no,Logistic Regression
+category,372,11,straight,medium,no,no,Logistic Regression
+category,1156,4,curved,low,yes,yes,Random Forest
+number,323,2,straight,medium,yes,no,KNN
+number,937,5,straight,low,yes,no,SVM
+category,1733,19,straight,low,yes,no,Logistic Regression
+number,293,17,curved,low,yes,yes,Gradient Boosting
+category,99,2,straight,low,yes,no,Logistic Regression
+category,100,19,rules,high,yes,yes,Random Forest
+category,573,12,straight,low,no,no,Logistic Regression
+number,182,3,rules,high,no,yes,Linear Regression
+number,129,12,rules,medium,no,no,Random Forest
+category,215,3,rules,high,yes,yes,SVM
+category,1405,14,curved,medium,yes,yes,Gradient Boosting
+category,168,15,straight,high,yes,yes,Logistic Regression
+number,147,6,curved,high,no,no,Random Forest
+number,1702,19,straight,high,no,yes,Linear Regression
+number,117,4,straight,medium,no,yes,Linear Regression
+category,915,10,straight,medium,yes,no,Logistic Regression
+category,1259,9,straight,high,no,yes,Logistic Regression
+number,79,10,straight,medium,yes,no,SVM
+category,266,2,rules,medium,no,no,Random Forest
+number,476,14,rules,medium,no,no,Gradient Boosting
+number,1950,10,curved,high,yes,no,SVM
+category,493,14,rules,medium,no,no,Gradient Boosting
+number,82,6,curved,high,no,no,Random Forest
+number,175,11,rules,high,yes,yes,Random Forest
+number,95,9,straight,low,yes,yes,Linear Regression
+number,328,8,curved,high,no,no,Gradient Boosting
+category,82,12,straight,low,no,yes,Logistic Regression
+number,100,7,curved,high,no,no,Random Forest
+number,1413,18,curved,high,yes,yes,Gradient Boosting
+number,289,12,curved,low,no,yes,Gradient Boosting
+category,260,17,rules,medium,no,yes,Gradient Boosting
+category,265,16,rules,medium,no,no,Gradient Boosting
+category,84,6,curved,medium,yes,no,Random Forest
+category,136,9,curved,high,yes,yes,Gradient Boosting
+number,1390,10,straight,medium,no,yes,Linear Regression
+category,295,6,rules,low,no,yes,Random Forest
+number,1285,3,curved,medium,yes,no,Random Forest
+number,1265,12,curved,low,yes,yes,Random Forest
+number,318,8,straight,low,no,yes,Linear Regression
+number,1106,9,straight,low,no,no,Linear Regression
+category,1753,19,straight,high,yes,no,Logistic Regression
+number,1439,14,straight,high,yes,no,Linear Regression
+category,639,6,rules,low,yes,no,Gradient Boosting
+category,1989,9,curved,high,no,yes,Random Forest
+number,90,14,rules,high,yes,no,Linear Regression
+category,1006,2,rules,medium,yes,yes,Gradient Boosting
+number,1583,15,rules,medium,no,yes,Random Forest
+number,1229,9,straight,high,no,no,Linear Regression
+number,191,14,straight,medium,no,yes,Linear Regression
+number,102,8,rules,medium,no,yes,Random Forest
+category,479,14,rules,high,yes,yes,Random Forest
+category,776,16,rules,low,yes,yes,Gradient Boosting
+number,824,7,straight,low,yes,yes,SVM
+category,307,5,curved,medium,yes,no,Random Forest
+number,1289,15,rules,medium,no,no,Gradient Boosting
+category,66,4,curved,low,yes,no,Random Forest
+category,1424,12,rules,high,yes,no,Gradient Boosting
+category,993,9,curved,high,yes,no,Gradient Boosting
+category,421,12,rules,high,yes,no,SVM
+number,448,14,straight,high,no,no,Linear Regression
+category,493,19,curved,medium,no,yes,Gradient Boosting
+number,107,20,curved,high,no,no,Random Forest
+category,102,15,rules,medium,no,yes,Random Forest
+category,240,4,curved,low,yes,yes,Random Forest
+number,705,16,curved,medium,yes,no,Gradient Boosting
+number,134,5,rules,low,no,no,Gradient Boosting
+number,276,14,curved,high,yes,no,Random Forest
+number,1565,16,curved,medium,no,no,Gradient Boosting
+category,161,7,rules,medium,no,yes,Random Forest
+category,249,15,curved,low,no,yes,Gradient Boosting
+category,237,19,rules,high,yes,yes,Random Forest
+category,212,4,curved,high,no,yes,SVM
+number,264,19,rules,medium,no,no,Gradient Boosting
+category,236,13,curved,medium,no,yes,Gradient Boosting
+number,253,6,curved,low,no,yes,Random Forest
+category,268,20,curved,low,no,yes,Gradient Boosting
+category,894,20,curved,medium,no,no,Gradient Boosting
+category,135,13,rules,high,no,yes,Logistic Regression
+category,822,6,curved,high,yes,yes,Random Forest
+number,434,15,curved,high,yes,yes,Random Forest
+category,723,19,straight,high,no,yes,Logistic Regression
+category,625,19,straight,medium,no,no,Logistic Regression
+category,456,20,straight,high,yes,yes,Logistic Regression
+category,281,11,rules,low,yes,no,Gradient Boosting
+number,750,5,rules,low,yes,no,Random Forest
+category,1293,3,straight,medium,no,no,Logistic Regression
+category,502,6,curved,high,yes,yes,Random Forest
+category,347,6,curved,low,yes,yes,Random Forest
+category,472,3,straight,high,no,yes,Logistic Regression
+category,229,13,straight,medium,no,yes,Logistic Regression
+category,61,7,curved,low,yes,no,Gradient Boosting
+category,60,9,rules,medium,yes,yes,Logistic Regression
+category,457,8,curved,low,no,yes,Gradient Boosting
+category,132,10,curved,low,yes,no,Random Forest
+number,123,2,straight,high,no,yes,Linear Regression
+category,421,6,straight,low,yes,no,Logistic Regression
+category,239,9,curved,high,yes,no,Gradient Boosting
+category,1270,10,rules,medium,no,no,Gradient Boosting
+number,80,20,rules,high,yes,yes,Random Forest
+category,287,3,straight,medium,yes,yes,Logistic Regression
+category,1270,6,curved,low,no,yes,Random Forest
+category,127,3,rules,medium,yes,no,SVM
+number,1369,15,rules,low,yes,no,Gradient Boosting
+number,172,19,curved,low,no,no,Gradient Boosting
+category,132,13,rules,high,no,yes,Random Forest
+category,1025,14,straight,low,yes,no,Logistic Regression
+category,1088,10,straight,high,yes,yes,Logistic Regression
+category,109,14,rules,medium,no,no,Logistic Regression
+number,140,10,straight,low,no,no,Linear Regression
+category,244,8,straight,high,no,yes,Logistic Regression
+number,493,7,straight,low,yes,no,Gradient Boosting
+number,628,10,curved,high,yes,no,Gradient Boosting
+number,62,8,straight,medium,no,yes,Linear Regression
+number,171,3,curved,low,no,no,SVM
+number,252,20,curved,low,no,no,Gradient Boosting
+category,355,12,straight,medium,no,yes,Logistic Regression
+number,680,18,curved,high,yes,no,Gradient Boosting
+number,85,2,rules,low,no,no,Gradient Boosting
+number,112,10,straight,medium,yes,no,SVM
+category,1212,15,curved,medium,yes,yes,Gradient Boosting
+category,208,10,straight,high,no,no,Logistic Regression
+number,1002,15,curved,low,no,no,Gradient Boosting
+number,178,9,curved,medium,yes,no,Random Forest
+number,505,16,straight,low,no,yes,Linear Regression
+category,202,13,curved,medium,yes,yes,Gradient Boosting
+number,360,7,rules,low,no,no,Gradient Boosting
+number,86,11,straight,medium,yes,no,SVM
+category,1865,14,straight,high,yes,yes,Logistic Regression
+number,362,15,straight,medium,no,yes,Linear Regression
+category,877,3,rules,medium,yes,no,Random Forest
+category,102,2,straight,low,no,yes,Random Forest
+category,581,7,rules,medium,no,yes,Gradient Boosting
+category,587,17,rules,high,no,no,Gradient Boosting
+number,272,19,curved,high,yes,no,Gradient Boosting
+category,162,11,curved,high,yes,yes,Random Forest
+number,1385,12,straight,medium,no,no,Linear Regression
+category,198,15,straight,medium,no,no,Logistic Regression
+number,83,5,rules,medium,no,yes,Random Forest
+category,786,9,straight,low,no,yes,Logistic Regression
+number,504,17,curved,high,no,no,Gradient Boosting
+number,114,2,straight,low,yes,yes,SVM
+category,95,11,curved,medium,no,no,Random Forest
+number,83,8,rules,high,yes,no,KNN
+number,144,13,straight,low,yes,yes,Linear Regression
+category,68,20,rules,high,yes,yes,Random Forest
+number,215,12,rules,medium,yes,no,Gradient Boosting
+category,1181,9,straight,low,no,no,Logistic Regression
+category,694,18,rules,low,no,no,Gradient Boosting
+number,388,3,curved,medium,yes,yes,Random Forest
+number,61,14,straight,low,no,yes,Linear Regression
+number,62,20,curved,high,yes,no,Linear Regression
+category,64,10,rules,medium,yes,yes,Random Forest
+number,156,20,straight,high,no,yes,Linear Regression
+category,119,10,curved,medium,yes,yes,Gradient Boosting
+number,1978,12,straight,high,yes,no,Gradient Boosting
+category,105,20,rules,low,yes,no,Gradient Boosting
+number,88,14,curved,medium,yes,no,Random Forest
+number,328,11,straight,high,no,no,Linear Regression
+number,395,17,curved,medium,yes,no,Gradient Boosting
+number,909,8,straight,low,no,no,Linear Regression
+number,197,12,straight,low,no,no,Linear Regression
+category,233,13,straight,low,no,no,Logistic Regression
+number,220,4,rules,medium,yes,yes,Random Forest
+number,715,17,rules,low,yes,yes,Random Forest
+number,1998,14,curved,high,yes,yes,Gradient Boosting
+number,149,13,rules,medium,no,no,Gradient Boosting
+number,862,17,rules,low,yes,yes,Random Forest
+category,217,20,curved,high,no,yes,Gradient Boosting
+number,89,6,straight,medium,yes,yes,Random Forest
+category,881,7,curved,medium,no,no,Gradient Boosting
+number,593,19,rules,low,no,yes,Random Forest
+number,840,3,curved,medium,no,no,SVM
+category,1521,18,rules,high,yes,no,Gradient Boosting
+category,160,18,curved,low,yes,yes,Gradient Boosting
+category,567,15,straight,high,yes,no,Logistic Regression
+category,559,16,curved,medium,no,no,Gradient Boosting
+category,259,7,curved,medium,yes,yes,Random Forest
+number,708,18,straight,high,no,no,Linear Regression
+category,195,7,curved,medium,no,yes,Gradient Boosting
+category,322,11,rules,low,no,yes,Gradient Boosting
+number,302,10,straight,high,no,yes,Linear Regression
+category,464,12,rules,low,no,no,Gradient Boosting
+category,84,3,straight,medium,yes,no,Gradient Boosting
+number,1027,2,rules,high,yes,yes,Gradient Boosting
+category,60,20,curved,high,yes,no,Random Forest
+number,81,19,rules,medium,no,yes,Random Forest
+category,247,13,straight,low,yes,no,Logistic Regression
+category,1729,8,rules,medium,no,yes,Random Forest
+number,122,10,rules,medium,yes,yes,KNN
+category,516,7,curved,low,no,no,Random Forest
+category,238,11,rules,low,no,yes,Gradient Boosting
+number,534,11,rules,high,no,no,Random Forest
+category,151,5,straight,low,no,yes,Logistic Regression
+number,857,7,rules,medium,yes,yes,Random Forest
+number,71,14,curved,medium,no,yes,Gradient Boosting
+category,1826,13,rules,high,no,no,Gradient Boosting
+number,636,11,rules,high,yes,yes,Random Forest
+number,411,19,straight,low,no,yes,Linear Regression
+category,87,11,rules,medium,no,no,SVM
+category,157,17,rules,medium,yes,no,Random Forest
+category,66,9,rules,low,no,no,Gradient Boosting
+number,1144,3,curved,low,yes,no,Random Forest
+number,1030,9,rules,low,no,no,Gradient Boosting
+category,123,18,curved,low,yes,yes,Random Forest
+category,1231,5,straight,low,no,no,Logistic Regression
+category,383,13,straight,high,no,yes,Logistic Regression
+number,256,3,rules,high,no,yes,Random Forest
+category,240,13,rules,high,yes,yes,Gradient Boosting
+category,191,18,curved,high,no,yes,Gradient Boosting
+number,163,14,straight,medium,no,no,Linear Regression
+number,93,20,rules,high,no,no,Gradient Boosting
+category,204,17,curved,high,no,yes,Gradient Boosting
+category,70,2,straight,high,yes,no,SVM
+category,1601,15,straight,medium,no,yes,Logistic Regression
+category,1458,5,straight,high,yes,yes,Logistic Regression
+category,672,4,curved,medium,no,yes,Random Forest
+category,539,7,rules,medium,no,no,Gradient Boosting
+category,827,20,curved,low,yes,no,Gradient Boosting
+category,78,19,rules,medium,no,yes,Gradient Boosting
+number,71,14,straight,medium,yes,no,Linear Regression
+category,540,12,straight,high,no,yes,Logistic Regression
+number,176,14,straight,medium,yes,yes,Gradient Boosting
+category,713,7,curved,low,no,no,Random Forest
+category,132,10,rules,medium,yes,yes,Gradient Boosting
+category,134,20,curved,low,yes,yes,Gradient Boosting
+number,100,6,curved,low,yes,yes,Random Forest
+category,86,15,straight,medium,no,yes,Logistic Regression
+category,113,5,straight,medium,yes,no,SVM
+category,416,5,straight,high,no,yes,Logistic Regression
+category,478,6,curved,low,no,no,Gradient Boosting
+category,69,6,curved,high,yes,yes,Random Forest
+number,979,20,curved,medium,no,no,Gradient Boosting
+category,194,9,curved,medium,no,yes,Gradient Boosting
+number,211,7,straight,low,no,no,Linear Regression
+category,73,9,straight,medium,yes,yes,Logistic Regression
+category,1363,20,rules,medium,yes,no,Gradient Boosting
+category,340,18,curved,low,no,yes,Gradient Boosting
+number,411,19,rules,high,no,no,Random Forest
+category,448,10,curved,low,yes,no,Gradient Boosting
+category,75,17,rules,low,no,no,Random Forest
+number,170,8,straight,low,no,yes,Linear Regression
+number,423,6,curved,high,no,no,SVM
+number,1284,8,straight,low,no,yes,Linear Regression
+category,273,10,curved,medium,no,yes,Gradient Boosting
+number,259,19,curved,medium,no,yes,Gradient Boosting
+category,259,3,straight,low,yes,yes,Logistic Regression
+category,1387,8,rules,high,no,no,Gradient Boosting
+category,186,6,rules,low,yes,no,Gradient Boosting
+category,701,7,rules,high,no,yes,Random Forest
+category,311,9,straight,high,no,yes,Logistic Regression
+number,128,17,curved,high,yes,yes,Random Forest
+number,862,20,curved,high,no,no,Gradient Boosting
+category,674,11,curved,high,no,no,Gradient Boosting
+number,1785,11,curved,high,yes,yes,Random Forest
+category,396,8,rules,medium,yes,no,Random Forest
+category,183,19,straight,medium,no,no,Logistic Regression
+number,528,9,rules,medium,no,yes,Random Forest
+category,562,11,curved,low,yes,no,Gradient Boosting
+category,1372,7,straight,low,yes,no,Logistic Regression
+number,585,9,curved,high,no,yes,Gradient Boosting
+category,285,13,curved,low,no,no,Gradient Boosting
+number,79,12,curved,medium,no,no,Random Forest
+category,92,8,curved,medium,yes,no,Random Forest
+category,199,16,curved,high,no,yes,Random Forest
+category,185,5,straight,medium,no,no,Logistic Regression
+category,207,6,curved,high,yes,yes,Random Forest
+category,1218,11,curved,high,no,yes,Random Forest
+number,341,5,rules,medium,no,yes,Gradient Boosting
+number,1940,10,straight,low,no,yes,Linear Regression
+category,319,9,rules,high,yes,no,SVM
+number,833,13,straight,medium,no,no,Linear Regression
+number,777,13,curved,medium,yes,yes,Gradient Boosting
+number,1790,3,straight,high,no,no,Linear Regression
+number,77,10,straight,low,yes,no,SVM
+number,181,7,curved,low,no,no,Gradient Boosting
+number,1867,7,straight,high,no,no,Linear Regression
+number,268,9,curved,low,no,no,Gradient Boosting
+category,99,2,rules,medium,no,no,Logistic Regression
+category,610,8,straight,low,no,no,Logistic Regression
+number,137,11,straight,low,yes,yes,Gradient Boosting
+number,1134,16,straight,medium,no,no,Linear Regression
+number,110,18,curved,medium,yes,yes,Gradient Boosting
+number,647,20,rules,low,yes,no,Gradient Boosting
+number,572,3,straight,medium,no,yes,Linear Regression
+number,905,16,rules,high,no,yes,Gradient Boosting
+number,79,10,straight,medium,yes,yes,Random Forest
+category,543,14,rules,high,no,yes,Gradient Boosting
+category,822,8,straight,medium,yes,no,Logistic Regression
+number,131,15,rules,high,yes,no,SVM
+category,903,13,rules,medium,no,yes,Random Forest
+number,1338,12,rules,high,yes,no,Random Forest
+category,224,8,straight,medium,no,yes,Logistic Regression
+number,180,14,curved,high,yes,yes,Random Forest
+category,453,10,straight,medium,no,no,Logistic Regression
+category,217,10,straight,high,yes,no,Logistic Regression
+number,472,11,straight,medium,yes,no,Linear Regression
+number,407,5,rules,medium,yes,no,Random Forest
+category,62,6,rules,low,yes,no,Random Forest
+category,107,2,straight,medium,yes,no,Logistic Regression
+number,1099,17,straight,medium,yes,no,SVM
+number,759,11,straight,high,yes,yes,Random Forest
+category,226,11,curved,low,no,yes,Gradient Boosting
+category,321,4,curved,low,no,no,Gradient Boosting
+category,920,15,straight,medium,no,yes,Logistic Regression
+number,180,14,curved,high,yes,yes,Random Forest
+category,144,5,rules,low,yes,yes,Gradient Boosting
+category,124,10,rules,low,yes,no,Gradient Boosting
+category,438,3,curved,medium,no,yes,SVM
+category,247,5,rules,low,yes,no,Random Forest
+category,1034,12,straight,high,no,no,Logistic Regression
+category,183,15,straight,medium,no,no,Logistic Regression
+category,109,16,straight,high,no,yes,Logistic Regression
+number,498,11,rules,medium,no,no,Gradient Boosting
+category,63,13,curved,low,yes,yes,Gradient Boosting
+category,209,9,rules,high,yes,no,Gradient Boosting
+number,147,5,straight,medium,yes,yes,SVM
+category,94,2,straight,low,yes,no,Logistic Regression
+number,1567,3,curved,low,no,yes,Gradient Boosting
+category,493,8,rules,low,no,no,Gradient Boosting
+number,1049,3,curved,medium,no,no,SVM
+number,1038,5,curved,low,no,yes,Gradient Boosting
+category,188,3,straight,low,yes,no,Logistic Regression
+category,392,3,straight,high,no,yes,Logistic Regression
+number,432,7,curved,low,yes,no,SVM
+category,926,7,straight,low,no,yes,Logistic Regression
+number,79,17,rules,high,yes,no,Random Forest
+category,467,10,rules,high,no,yes,Random Forest
+category,504,8,curved,medium,no,no,Gradient Boosting
+category,283,6,straight,medium,no,yes,Logistic Regression
+category,1068,19,rules,high,no,yes,Gradient Boosting
+category,295,13,rules,high,yes,yes,Logistic Regression
+number,240,6,curved,medium,yes,yes,Gradient Boosting
+category,162,12,curved,low,yes,yes,Random Forest
+number,79,9,curved,high,no,no,Random Forest
+category,1502,2,curved,medium,no,yes,SVM
+number,1437,8,curved,high,no,yes,Gradient Boosting
+category,148,8,straight,medium,yes,yes,SVM
+category,544,17,straight,low,yes,no,Logistic Regression
+category,483,5,curved,low,yes,no,Gradient Boosting
+category,430,2,curved,medium,no,no,Gradient Boosting
+category,232,17,rules,high,no,no,Logistic Regression
+category,1074,17,rules,low,yes,no,Gradient Boosting
+number,65,6,rules,high,no,yes,Linear Regression
+category,1681,15,straight,medium,yes,yes,Logistic Regression
+number,136,18,straight,high,yes,yes,SVM
+category,1281,17,curved,high,no,yes,Gradient Boosting
+category,105,20,rules,low,yes,yes,SVM
+number,227,8,straight,high,no,yes,Linear Regression
+number,995,7,straight,medium,no,no,Linear Regression
+number,177,8,curved,medium,no,no,Gradient Boosting
+number,84,8,straight,medium,yes,no,SVM
+category,323,18,rules,medium,no,yes,Gradient Boosting
+number,930,17,curved,high,no,yes,Gradient Boosting
+category,245,19,straight,high,no,no,Logistic Regression
+category,221,8,straight,medium,no,yes,Logistic Regression
+category,85,5,curved,medium,no,yes,Random Forest
+number,1217,2,rules,low,no,yes,Gradient Boosting
+category,173,18,curved,high,no,yes,Gradient Boosting
+number,1039,3,curved,medium,no,no,SVM
+number,266,12,straight,low,yes,yes,SVM
+category,90,15,rules,high,no,no,Gradient Boosting
+category,408,6,straight,high,no,yes,Logistic Regression
+number,170,11,straight,high,yes,no,SVM
+number,120,16,straight,low,no,no,Linear Regression
+category,324,7,rules,medium,yes,yes,Random Forest
+number,175,18,curved,high,no,no,Random Forest
+number,1010,2,rules,medium,no,yes,Gradient Boosting
+number,82,17,curved,medium,yes,no,Gradient Boosting
+category,92,19,curved,medium,no,yes,Gradient Boosting
+category,333,9,straight,low,no,no,Logistic Regression
+category,104,2,straight,medium,no,yes,Gradient Boosting
+category,188,10,rules,medium,no,no,SVM
+number,81,20,rules,high,yes,no,SVM
+category,412,13,straight,low,no,no,Logistic Regression
+category,110,14,curved,high,no,no,Random Forest
+number,1003,20,rules,low,no,yes,Gradient Boosting
+category,272,6,rules,low,yes,no,Gradient Boosting
+category,122,20,rules,high,yes,yes,Logistic Regression
+category,613,9,straight,low,yes,no,Logistic Regression
+number,1694,19,rules,low,yes,yes,Random Forest
+number,885,17,straight,low,no,yes,Linear Regression
+category,1523,20,rules,low,yes,no,Gradient Boosting
+number,1843,6,rules,low,yes,yes,Random Forest
+category,1283,6,curved,low,yes,yes,Random Forest
+category,659,11,straight,high,no,no,Logistic Regression
+number,1540,8,straight,medium,yes,yes,SVM
+category,208,20,rules,high,no,yes,Logistic Regression
+category,1821,16,rules,low,no,no,Random Forest
+number,129,9,rules,high,yes,yes,Random Forest
+category,72,19,rules,low,yes,yes,Random Forest
+category,104,18,curved,low,yes,no,Gradient Boosting
+number,1578,19,rules,high,no,no,Gradient Boosting
+category,1203,19,rules,medium,no,no,Gradient Boosting
+category,1565,10,curved,medium,no,no,Gradient Boosting
+category,202,15,curved,medium,no,yes,Gradient Boosting
+category,1043,9,rules,low,yes,no,Gradient Boosting
+number,72,17,rules,high,no,no,Linear Regression
+category,298,18,rules,high,yes,yes,Random Forest
+category,101,17,curved,high,yes,yes,Random Forest
+number,76,11,curved,medium,no,no,Gradient Boosting
+number,68,12,curved,high,no,no,Random Forest
+number,972,3,straight,medium,yes,no,SVM
+number,109,14,straight,medium,no,yes,Linear Regression
+category,103,3,curved,medium,no,no,Random Forest
+category,232,2,curved,medium,yes,yes,Random Forest
+category,398,16,rules,high,yes,yes,Random Forest
+category,128,15,curved,low,yes,yes,Gradient Boosting
+number,171,10,rules,low,yes,no,Gradient Boosting
+category,1380,20,straight,low,no,yes,Logistic Regression
+number,369,10,straight,low,no,no,Linear Regression
+category,223,11,straight,high,no,yes,Logistic Regression
+number,408,3,rules,medium,yes,yes,Random Forest
+number,131,5,curved,high,no,no,Random Forest
+number,76,18,curved,high,yes,yes,Random Forest
+number,72,12,straight,high,yes,no,SVM
+number,815,6,curved,medium,no,no,SVM
+category,62,3,curved,medium,no,yes,Gradient Boosting
+category,383,14,curved,medium,no,no,Gradient Boosting
+number,1427,16,rules,low,no,no,Gradient Boosting
+category,355,15,curved,low,no,yes,Gradient Boosting
+category,505,10,rules,low,yes,yes,Gradient Boosting
+category,130,10,rules,low,yes,yes,Gradient Boosting
+category,424,11,curved,medium,yes,no,Gradient Boosting
+category,600,18,curved,medium,yes,yes,Gradient Boosting
+number,396,13,rules,high,no,yes,Random Forest
+category,71,20,straight,high,no,yes,Logistic Regression
+number,973,5,rules,medium,yes,yes,SVM
+number,588,6,straight,medium,no,no,Linear Regression
+number,476,19,straight,medium,yes,yes,SVM
+category,783,14,rules,low,yes,no,Gradient Boosting
+category,1225,9,curved,low,yes,no,Gradient Boosting
+category,850,15,curved,high,no,no,Random Forest
+category,489,7,straight,medium,yes,yes,Random Forest
+number,640,4,rules,high,no,no,Gradient Boosting
+category,305,20,rules,high,no,no,Random Forest
+number,172,9,rules,low,yes,no,Gradient Boosting
+category,279,5,curved,low,no,no,Random Forest
+category,140,20,curved,medium,yes,yes,Random Forest
+number,848,6,straight,medium,yes,yes,KNN
+number,436,17,straight,low,no,yes,Linear Regression
+category,263,19,curved,low,yes,no,Random Forest
+category,791,11,rules,medium,no,yes,Gradient Boosting
+category,242,6,curved,medium,no,yes,Random Forest
+number,64,14,curved,medium,yes,no,Random Forest
+category,77,3,curved,medium,yes,yes,Gradient Boosting
+category,1992,10,rules,high,no,yes,Gradient Boosting
+category,201,11,straight,low,no,no,Logistic Regression
+category,409,15,curved,medium,yes,yes,Random Forest
+number,104,20,rules,high,no,yes,Random Forest
+category,1028,4,curved,medium,no,yes,Random Forest
+number,458,12,rules,high,yes,no,Random Forest
+number,118,14,curved,high,no,no,Random Forest
+category,158,4,straight,low,no,no,Logistic Regression
+category,330,5,curved,high,yes,yes,Random Forest
+number,117,2,rules,low,no,yes,Gradient Boosting
+number,189,17,curved,low,no,no,Gradient Boosting
+number,210,16,straight,high,no,yes,Linear Regression
+number,109,10,rules,medium,no,no,Gradient Boosting
+number,1684,9,straight,low,no,no,Linear Regression
+number,708,13,straight,medium,no,no,Linear Regression
+number,362,20,rules,low,no,yes,Random Forest
+category,1048,13,curved,high,yes,yes,Gradient Boosting
+category,496,10,curved,high,yes,yes,Random Forest
+category,99,16,curved,medium,yes,no,Gradient Boosting
+category,123,6,straight,low,no,no,Logistic Regression
+number,878,5,rules,high,no,yes,Gradient Boosting
+number,66,10,straight,low,yes,no,SVM
+number,1000,9,rules,medium,no,yes,Random Forest
+number,70,17,straight,high,no,no,SVM
+number,1161,15,straight,medium,no,no,Linear Regression
+category,374,3,curved,medium,no,no,SVM
+number,639,18,curved,medium,no,yes,Gradient Boosting
+number,348,5,rules,high,yes,yes,Gradient Boosting
+number,664,15,straight,high,yes,no,SVM
+category,62,9,rules,low,yes,no,Logistic Regression
+category,1391,6,straight,high,no,no,Logistic Regression
+number,526,15,rules,high,no,no,Random Forest
+category,349,15,straight,high,no,no,Logistic Regression
+number,586,19,straight,medium,yes,yes,Gradient Boosting
+number,182,15,straight,medium,yes,no,SVM
+number,382,10,straight,high,yes,no,Linear Regression
+category,1918,5,curved,high,yes,no,Gradient Boosting
+category,356,5,curved,medium,yes,no,Random Forest
+category,500,14,curved,high,yes,no,Random Forest
+category,208,18,straight,medium,yes,no,Logistic Regression
+number,341,13,straight,medium,yes,no,Linear Regression
+category,472,11,curved,medium,no,yes,Gradient Boosting
+category,174,15,curved,medium,yes,yes,Gradient Boosting
+number,84,17,curved,low,yes,no,Random Forest
+category,429,5,curved,low,yes,no,Gradient Boosting
+number,142,3,rules,high,yes,no,Random Forest
+number,325,7,curved,low,yes,no,Gradient Boosting
+number,1068,13,straight,medium,yes,yes,SVM
+category,918,8,straight,low,no,yes,Logistic Regression
+number,204,16,curved,medium,yes,yes,Gradient Boosting
+number,79,5,rules,medium,no,no,Linear Regression
+number,1150,14,straight,low,no,yes,Linear Regression
+category,88,15,straight,medium,yes,yes,Gradient Boosting
+category,164,18,curved,high,no,no,Gradient Boosting
+number,175,18,straight,low,no,yes,Linear Regression
+number,605,4,curved,low,yes,yes,Random Forest
+number,109,17,straight,low,yes,no,SVM
+category,946,11,curved,high,yes,no,Gradient Boosting
+number,612,4,straight,low,no,no,Linear Regression
+number,1406,18,straight,high,no,no,Linear Regression
+category,304,4,straight,medium,no,no,Logistic Regression
+category,194,11,curved,high,no,no,Random Forest
+category,219,20,curved,high,no,yes,Gradient Boosting
+category,68,3,straight,low,no,yes,Logistic Regression
+number,64,13,straight,low,no,yes,Linear Regression
+category,583,9,curved,low,yes,yes,Random Forest
+category,247,20,straight,medium,no,yes,Logistic Regression
+category,82,12,curved,high,yes,no,Random Forest
+category,120,10,rules,low,yes,no,Logistic Regression
+category,200,2,rules,low,no,no,Random Forest
+category,494,3,straight,medium,no,yes,Logistic Regression
+category,104,15,straight,high,no,no,Logistic Regression
+number,95,17,curved,high,yes,no,SVM
+number,1332,5,straight,medium,no,yes,Linear Regression
+category,287,5,straight,high,yes,no,Logistic Regression
+category,822,11,rules,high,no,yes,Gradient Boosting
+number,133,7,straight,high,no,no,Linear Regression
+number,190,8,straight,medium,yes,yes,SVM
+category,1354,10,rules,low,no,no,Gradient Boosting
+number,847,7,curved,low,no,no,SVM
+number,88,12,curved,high,yes,yes,Random Forest
+number,1058,20,curved,medium,yes,no,SVM
+number,235,2,rules,low,yes,no,Gradient Boosting
+number,1163,3,straight,high,yes,yes,SVM
+number,473,11,rules,low,no,yes,Gradient Boosting
+number,180,11,straight,medium,yes,yes,SVM
+category,283,13,curved,medium,yes,no,Gradient Boosting
+number,1334,13,rules,low,no,no,Gradient Boosting
+number,194,17,rules,low,no,yes,Gradient Boosting
+number,368,2,straight,low,no,yes,Linear Regression
+number,1480,4,rules,medium,no,yes,Gradient Boosting
+number,1584,8,rules,high,yes,yes,Gradient Boosting
+number,820,12,straight,low,no,yes,Linear Regression
+number,564,9,straight,low,yes,no,SVM
+category,391,10,rules,low,yes,no,Gradient Boosting
+category,75,10,rules,medium,no,no,Gradient Boosting
+number,1082,7,straight,medium,yes,no,KNN
+number,460,3,rules,medium,no,no,Gradient Boosting
+number,83,20,straight,medium,no,yes,Linear Regression
+number,136,20,curved,medium,no,yes,Gradient Boosting
+number,478,13,curved,low,yes,no,Gradient Boosting
+category,227,20,straight,high,no,no,Logistic Regression
+number,114,5,curved,medium,yes,yes,Random Forest
+category,1805,13,rules,low,yes,no,Random Forest
+category,609,11,straight,low,no,no,Logistic Regression
+category,64,19,straight,high,yes,yes,Logistic Regression
+category,523,12,rules,high,yes,no,Gradient Boosting
+number,1725,3,straight,medium,yes,no,SVM
+category,750,15,rules,low,no,no,Gradient Boosting
+number,124,5,straight,low,no,yes,Linear Regression
+number,463,4,straight,low,yes,no,SVM
+number,321,18,straight,high,no,no,Linear Regression
+category,1885,17,rules,high,no,yes,Random Forest
+category,422,13,straight,high,yes,no,Logistic Regression
+category,139,6,curved,medium,no,yes,Gradient Boosting
+category,510,4,curved,high,yes,yes,Random Forest
+number,175,2,rules,medium,no,yes,Random Forest
+category,1787,14,curved,low,yes,yes,Gradient Boosting
+category,610,7,straight,medium,yes,no,Logistic Regression
+category,204,2,rules,low,no,no,Gradient Boosting
+number,1237,15,rules,medium,yes,no,Random Forest
+category,284,7,rules,high,yes,no,SVM
+category,317,2,curved,low,yes,no,KNN
+number,92,8,curved,low,no,no,Gradient Boosting
+number,118,2,rules,low,no,yes,Random Forest
+number,140,15,straight,medium,no,yes,Linear Regression
+category,960,2,curved,medium,no,no,SVM
+category,899,10,straight,medium,no,yes,Logistic Regression
+category,186,7,rules,high,yes,no,Gradient Boosting
+category,100,20,rules,low,yes,yes,Gradient Boosting
+category,317,8,rules,medium,yes,yes,Gradient Boosting
+category,110,19,rules,high,no,yes,Gradient Boosting
+number,248,10,straight,medium,yes,yes,SVM
+category,158,15,rules,high,no,no,Logistic Regression
+category,903,3,straight,low,yes,yes,Logistic Regression
+category,590,19,straight,high,no,no,Logistic Regression
+number,1466,9,rules,low,no,no,Gradient Boosting
+number,1111,20,curved,medium,no,yes,Gradient Boosting
+number,426,19,curved,low,no,no,Gradient Boosting
+category,1846,11,curved,high,no,no,Gradient Boosting
+category,724,15,straight,low,no,no,Logistic Regression
+number,344,10,straight,medium,no,no,Linear Regression
+number,486,3,rules,low,yes,yes,SVM
+category,102,3,rules,medium,yes,no,Gradient Boosting
+category,895,6,straight,high,yes,yes,Logistic Regression
+category,63,12,rules,low,no,yes,Logistic Regression
+number,1272,15,rules,high,no,no,Gradient Boosting
+category,797,20,rules,high,yes,yes,Logistic Regression
+number,1424,17,straight,high,no,no,Linear Regression
+number,1867,16,curved,high,no,yes,Gradient Boosting
+category,785,12,straight,low,no,no,Logistic Regression
+number,156,6,straight,medium,yes,no,SVM
+number,361,6,straight,low,no,no,Linear Regression
+number,76,4,curved,low,no,yes,Gradient Boosting
+number,67,13,curved,high,yes,no,Random Forest
+number,92,8,rules,medium,yes,no,Random Forest
+number,1332,4,rules,low,yes,yes,Gradient Boosting
+category,302,14,rules,high,yes,yes,Random Forest
+number,430,7,curved,high,yes,no,Random Forest
+category,113,15,rules,medium,yes,no,Logistic Regression
+number,133,20,rules,high,yes,no,SVM
+number,488,2,straight,medium,no,yes,Linear Regression
+number,316,6,curved,low,no,no,Gradient Boosting
+category,359,6,curved,low,yes,no,Gradient Boosting
+number,526,11,rules,medium,no,yes,Random Forest
+category,134,8,curved,medium,no,no,Gradient Boosting
+number,1781,8,curved,medium,yes,yes,Random Forest
+category,83,19,curved,high,no,no,Gradient Boosting
+number,1197,2,curved,low,no,no,SVM
+number,652,11,straight,low,yes,yes,SVM
+category,96,14,curved,low,no,no,Random Forest
+category,1535,6,curved,high,yes,no,Gradient Boosting
+category,1256,20,straight,low,no,no,Logistic Regression
+category,134,3,rules,medium,no,yes,Gradient Boosting
+number,735,15,rules,medium,yes,yes,Gradient Boosting
+category,62,18,rules,high,yes,no,KNN
+category,1169,4,straight,low,no,no,Logistic Regression
+number,1098,5,curved,low,yes,yes,SVM
+category,505,15,straight,medium,yes,yes,SVM
+number,64,5,rules,high,no,yes,Linear Regression
+category,62,8,rules,medium,no,yes,Random Forest
+number,1165,7,rules,high,no,no,Gradient Boosting
+number,595,16,rules,high,no,no,Gradient Boosting
+category,544,11,curved,low,yes,no,Gradient Boosting
+category,76,12,curved,high,yes,no,Logistic Regression
+number,309,19,curved,medium,no,yes,Gradient Boosting
+number,589,3,rules,high,no,yes,Gradient Boosting
+number,596,7,straight,high,no,yes,Linear Regression
+number,1712,18,curved,medium,no,no,Gradient Boosting
+number,981,11,curved,high,yes,no,SVM
+number,1432,15,rules,high,no,no,Gradient Boosting
+number,105,6,curved,low,yes,yes,Random Forest
+category,193,20,straight,low,yes,no,SVM
+number,1466,13,rules,high,yes,yes,Random Forest
+number,675,3,straight,medium,yes,no,SVM
+category,386,9,rules,low,no,yes,Gradient Boosting
+number,519,2,rules,low,no,no,Random Forest
+number,173,12,rules,low,no,no,Gradient Boosting
+number,64,15,rules,medium,yes,no,Random Forest
+number,591,20,curved,high,no,yes,Gradient Boosting
+number,488,9,straight,low,no,no,Linear Regression
+number,75,20,rules,medium,yes,yes,Random Forest
+category,94,10,curved,high,yes,no,Gradient Boosting
+number,289,7,rules,medium,yes,yes,Random Forest
+category,114,18,curved,high,no,yes,Random Forest
+number,184,14,rules,low,no,no,Gradient Boosting
+category,161,17,rules,high,no,no,Gradient Boosting
+number,1156,10,straight,low,no,no,Linear Regression
+number,87,3,rules,medium,yes,no,KNN
+number,675,20,straight,medium,yes,yes,SVM
+category,470,4,curved,high,no,yes,SVM
+number,66,6,curved,medium,no,no,Gradient Boosting
+category,890,17,curved,medium,yes,yes,Gradient Boosting
+number,339,19,curved,medium,no,no,Gradient Boosting
+number,402,3,rules,high,yes,yes,Random Forest
+category,221,18,curved,high,yes,no,Gradient Boosting
+category,1666,6,curved,high,yes,no,Gradient Boosting
+number,68,11,rules,low,no,yes,Random Forest
+number,737,9,straight,medium,no,yes,Linear Regression
+category,1868,14,curved,high,no,no,Gradient Boosting
+category,132,10,curved,low,no,yes,Gradient Boosting
+category,910,11,curved,medium,yes,no,Gradient Boosting
+number,132,10,rules,high,no,no,Random Forest
+category,261,4,rules,medium,no,no,Gradient Boosting
+number,92,6,curved,medium,no,no,SVM
+number,78,15,straight,high,no,yes,SVM
+category,433,6,straight,high,no,yes,Logistic Regression
+number,649,2,straight,low,no,yes,Linear Regression
+category,312,10,curved,medium,no,no,Gradient Boosting
+number,77,14,curved,medium,yes,no,Random Forest
+category,98,10,straight,medium,yes,no,Logistic Regression
+number,499,17,rules,medium,no,no,Gradient Boosting
+number,379,5,rules,medium,no,no,Gradient Boosting
+number,268,17,straight,medium,yes,no,SVM
+category,1442,6,curved,high,no,yes,Gradient Boosting
+category,124,11,rules,medium,yes,yes,SVM
+category,337,2,straight,high,yes,yes,Logistic Regression
+category,488,5,straight,medium,no,no,Logistic Regression
+category,172,6,curved,low,no,yes,Gradient Boosting
+category,1446,4,rules,high,no,no,Logistic Regression
+number,1055,4,curved,medium,yes,yes,Random Forest
+number,612,19,curved,low,no,no,Gradient Boosting
+number,473,4,rules,high,yes,no,Gradient Boosting
+number,1400,8,rules,medium,yes,yes,Random Forest
+category,391,10,rules,low,no,no,Random Forest
+number,869,8,straight,low,no,no,Linear Regression
+number,794,12,curved,high,no,no,Gradient Boosting
+number,156,19,curved,medium,yes,no,KNN
+number,522,16,rules,high,no,no,Gradient Boosting
+category,67,20,curved,high,yes,no,Random Forest
+number,573,15,straight,high,no,yes,Linear Regression
+category,771,8,rules,low,yes,yes,Random Forest
+number,80,11,curved,low,yes,no,Gradient Boosting
+category,521,11,curved,high,no,no,Gradient Boosting
+category,118,2,curved,low,yes,no,KNN
+category,1158,3,curved,medium,yes,no,SVM
+number,629,20,straight,high,yes,no,SVM
+category,1866,17,curved,low,yes,no,Gradient Boosting
+category,102,9,rules,medium,no,yes,Random Forest
+number,89,9,curved,high,no,yes,Gradient Boosting
+number,809,17,curved,low,yes,yes,Gradient Boosting
+number,127,12,straight,high,yes,no,SVM
+number,625,3,straight,low,yes,yes,KNN
+category,1502,9,rules,medium,yes,no,Gradient Boosting
+category,467,13,rules,medium,no,yes,Random Forest
+number,80,3,curved,low,yes,yes,Random Forest
+category,62,12,rules,low,no,yes,Random Forest
+number,1983,8,straight,low,yes,yes,Random Forest
+category,176,16,straight,low,yes,yes,Gradient Boosting
+number,271,10,curved,high,no,no,Gradient Boosting
+category,98,9,straight,low,no,no,Logistic Regression
+category,378,6,curved,low,no,no,Gradient Boosting
+number,139,8,straight,high,no,no,Linear Regression
+category,496,2,rules,low,yes,no,Random Forest
+category,1793,13,straight,high,yes,no,Logistic Regression
+number,1251,8,curved,medium,no,no,Gradient Boosting
+category,1027,12,straight,low,no,no,Logistic Regression
+number,1237,5,straight,high,no,no,Linear Regression
+category,271,16,curved,high,no,yes,Gradient Boosting
+category,353,6,rules,low,yes,yes,Gradient Boosting
+number,989,20,curved,medium,yes,no,Gradient Boosting
+number,125,17,straight,high,yes,yes,Linear Regression
+number,224,8,straight,low,yes,yes,SVM
+number,166,12,rules,medium,no,no,Random Forest
+number,188,4,straight,low,no,no,Linear Regression
+category,258,13,rules,low,yes,yes,Random Forest
+category,241,17,straight,high,no,yes,Logistic Regression
+number,81,3,rules,medium,no,yes,Random Forest
+number,917,20,curved,low,yes,no,Gradient Boosting
+category,907,7,straight,medium,yes,no,Logistic Regression
+number,249,11,rules,medium,no,yes,Random Forest
+category,161,5,curved,high,yes,no,Random Forest
+number,1260,8,straight,medium,no,no,Linear Regression
+category,85,19,rules,low,no,yes,KNN
+category,130,6,curved,low,yes,no,Gradient Boosting
+category,261,18,straight,low,no,no,Logistic Regression
+category,381,15,straight,low,no,no,Logistic Regression
+number,136,2,straight,medium,no,no,Linear Regression
+number,848,17,rules,medium,yes,no,Random Forest
+number,60,19,rules,medium,yes,yes,Random Forest
+number,75,3,rules,high,no,no,Random Forest
+category,1912,2,straight,low,no,no,Logistic Regression
+number,477,11,straight,medium,yes,no,SVM
+number,211,2,curved,low,yes,yes,Random Forest
+number,1836,2,straight,low,yes,yes,SVM
+number,235,19,rules,low,yes,yes,Gradient Boosting
+category,1552,13,curved,high,no,no,Gradient Boosting
+number,175,17,straight,low,no,yes,Linear Regression
+number,536,13,straight,high,no,no,Linear Regression
+number,114,13,curved,low,yes,no,Gradient Boosting
+number,162,17,straight,high,no,no,Linear Regression
+category,74,5,straight,low,yes,yes,Random Forest
+number,1996,5,straight,medium,no,no,Linear Regression
+category,1489,16,rules,low,no,yes,Gradient Boosting
+number,558,2,straight,low,no,no,Linear Regression
+number,1460,8,rules,medium,no,yes,Random Forest
+number,1275,4,straight,low,yes,yes,KNN
+number,209,9,rules,low,no,no,Gradient Boosting
+number,727,16,curved,medium,no,yes,Gradient Boosting
+number,975,6,rules,low,no,yes,Gradient Boosting
+category,299,14,rules,high,yes,no,Gradient Boosting
+category,221,4,curved,low,yes,yes,Gradient Boosting
+category,333,2,straight,low,no,no,Logistic Regression
+number,1601,7,straight,low,yes,yes,SVM
+number,384,8,straight,low,no,yes,Linear Regression
+category,76,3,curved,medium,no,yes,Gradient Boosting
+number,61,11,rules,high,no,no,Linear Regression
+category,150,11,rules,medium,yes,no,Random Forest
+category,111,4,curved,low,yes,no,Random Forest
+number,217,20,rules,low,no,yes,Gradient Boosting
+number,1188,5,rules,low,yes,no,SVM
+number,103,7,curved,high,no,no,Random Forest
+number,926,12,curved,high,no,yes,Gradient Boosting
+number,303,7,rules,high,no,yes,Random Forest
+category,1476,8,straight,low,yes,yes,Logistic Regression
+category,327,10,curved,low,yes,yes,Gradient Boosting
+number,1850,4,straight,low,yes,yes,SVM
+number,1290,14,straight,low,yes,no,Linear Regression
+category,94,20,rules,low,yes,no,Logistic Regression
+category,233,13,straight,high,no,yes,Logistic Regression
+category,87,19,straight,high,yes,no,KNN
+category,1098,3,straight,low,no,yes,Logistic Regression
+category,190,7,curved,high,yes,no,Random Forest
+category,741,12,curved,medium,no,yes,Gradient Boosting
+category,220,13,curved,high,no,no,Random Forest
+number,381,15,curved,medium,yes,no,Gradient Boosting
+category,440,16,straight,low,no,no,Logistic Regression
+number,203,19,curved,high,no,yes,Random Forest
+category,1032,13,curved,medium,yes,no,Gradient Boosting
+category,1492,8,straight,low,yes,no,Logistic Regression
+number,110,7,rules,medium,yes,no,SVM
+category,85,18,rules,medium,no,no,Logistic Regression
+category,650,4,rules,medium,yes,no,Gradient Boosting
+number,87,7,straight,low,yes,no,Linear Regression
+number,771,16,curved,low,yes,yes,Gradient Boosting
+number,558,7,straight,low,yes,yes,SVM
+number,1089,4,straight,medium,yes,no,SVM
+number,703,6,curved,high,yes,yes,Random Forest
+category,1077,2,curved,low,yes,no,Random Forest
+category,367,19,straight,high,yes,no,Logistic Regression
+category,1952,6,rules,low,yes,yes,Gradient Boosting
+number,113,15,rules,medium,no,yes,Gradient Boosting
+category,1359,9,straight,medium,yes,no,Logistic Regression
+number,454,13,rules,medium,yes,yes,Random Forest
+category,364,15,straight,low,no,no,Logistic Regression
+number,218,3,straight,high,no,yes,Linear Regression
+number,198,17,rules,low,yes,no,Random Forest
